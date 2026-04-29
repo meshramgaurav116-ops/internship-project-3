@@ -1,0 +1,45 @@
+body {
+  font-family: Arial;
+  background: #222;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: #333;
+  padding: 20px;
+  width: 400px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+button {
+  padding: 10px;
+  margin: 10px;
+  background: teal;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: darkcyan;
+}
+
+.option {
+  display: block;
+  margin: 10px;
+  padding: 10px;
+  background: #555;
+  cursor: pointer;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .container {
+    width: 90%;
+  }
+}
